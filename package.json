@@ -1,0 +1,40 @@
+{
+  "name": "mockup-studio-pro",
+  "productName": "Mockup Studio Pro",
+  "version": "1.0.0",
+  "description": "Professional product mockup generator for Windows",
+  "main": "main.js",
+  "author": "Mockup Studio Pro",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.mockupstudiopro.app",
+    "productName": "Mockup Studio Pro",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["main.js", "preload.js", "src/**/*", "build/icon.ico", "package.json"],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": ["nsis", "portable"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mockup Studio Pro",
+      "artifactName": "Mockup-Studio-Pro-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Mockup-Studio-Pro-Portable-${version}.${ext}"
+    }
+  }
+}

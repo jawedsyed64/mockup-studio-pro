@@ -18,11 +18,22 @@
   "build": {
     "appId": "com.mockupstudiopro.app",
     "productName": "Mockup Studio Pro",
-    "directories": { "output": "dist", "buildResources": "build" },
-    "files": ["main.js", "preload.js", "src/**/*", "build/icon.ico", "package.json"],
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "icon.ico",
+      "package.json"
+    ],
     "win": {
-      "icon": "build/icon.ico",
-      "target": ["nsis", "portable"]
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
     },
     "nsis": {
       "oneClick": false,

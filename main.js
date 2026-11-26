@@ -65,7 +65,7 @@ function createWindow() {
     minWidth: 1000, minHeight: 640,
     backgroundColor: '#141518',
     title: 'Mockup Studio Pro',
-    icon: path.join(__dirname, 'build', 'icon.ico'),
+    icon: path.join(__dirname, 'icon.ico'),
     show: false,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
@@ -82,7 +82,7 @@ function createWindow() {
   // open external links in the default browser, never inside the app
   win.webContents.setWindowOpenHandler(({ url }) => { if (/^https:\/\//.test(url)) shell.openExternal(url); return { action: 'deny' }; });
   win.webContents.on('will-navigate', e => e.preventDefault());
-  win.loadFile(path.join(__dirname, 'src', 'index.html'));
+  win.loadFile(path.join(__dirname, 'index.html'));
 }
 
 // Save a file chosen through the native Windows "Save As" dialog

@@ -32,10 +32,10 @@ npm run dist       # builds the .exe files into the dist folder
 
 | File | Purpose |
 |---|---|
-| `src/index.html` | The whole mockup studio: interface, product renderer, artwork mapping, templates and export |
+| `index.html` | The whole mockup studio: interface, product renderer, artwork mapping, templates and export |
 | `main.js` | Opens the app window, adds the Windows menu bar and handles the native Save dialog |
 | `preload.js` | Safe bridge between the page and Windows |
-| `build/icon.ico` | App icon |
+| `icon.ico` | App icon |
 | `.github/workflows/build.yml` | Builds the installer and the portable exe on GitHub |
 
 ## Keyboard shortcuts
